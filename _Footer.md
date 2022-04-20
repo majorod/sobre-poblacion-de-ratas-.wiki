@@ -1,1 +1,1 @@
-Estamos dibujando nuestra proyecto en biodimensional y triomensinal 
+Estamos dibujando nuestra proyecto en biodimensional y tridimencional
