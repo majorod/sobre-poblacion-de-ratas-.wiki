@@ -1,3 +1,3 @@
-estamos trabajando en el proyecto de sobre población de ratas ,  hicimos el proyecto en 2D y 3D 
+estamos trabajando en el proyecto de sobre población de ratas ,  hicimos el proyecto en 2D y 3D . Estamos dibujando nuestra proyecto en biodimensional y tridimencional y montando la foto del proyecto. Estamos haciendo una actividad en execel del proyecto de nosotros . para planificar nuestro diseño necesitamos un valde , veneno ,agua, queso,madera y silicona LA SOLUCION : ES QUE CON ESO PODAMOS HACER UNA DISMINUCION DE L sobre población de ratas y la disminución de daño del medio ambiente
 ![Sin título](https://user-images.githubusercontent.com/101754987/166524685-e4d5e009-5c6f-4bcd-969e-cb926b3d5bfa.png)
 
