@@ -1,1 +1,1 @@
-Escribo el problema
+el problema es  sobre población de ratas, es que por tanta sobre población de ratas produce enfermedades por ejemplo :el SPH, la leptospirosis, coriomeningitis linfocítica, peste y tifus. esto produce una disminución de población en el ser humano 
