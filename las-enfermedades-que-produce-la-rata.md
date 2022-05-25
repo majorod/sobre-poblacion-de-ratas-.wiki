@@ -1,3 +1,8 @@
+
+
+![04_14](https://user-images.githubusercontent.com/102619372/170342948-93e29979-6d1e-4c7b-9268-d1e2041771fd.jpg)
+
+
 A lo largo de los años las ratas han tenido varias enfermedades las cuales son dañinas para los animales y humanos como.
 
 SPH, la leptospirosis, cori meningitis linfocítica, peste y tifus.
