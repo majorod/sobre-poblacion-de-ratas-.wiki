@@ -1,2 +1,0 @@
-HEMOS ESTADO AVANZANDO CON LA SOBRE POBLACION DE RATAS, CON LAS FIGURAS BIODIMENCIONAL Y TRIDIMENCIONAL A medida que las nuevas generaciones llegaban a la edad adulta muchos ratones no podían encontrar parejas o un lugar jerárquico en la sociedad. Las hembras se quedaban auto aisladas y solas en las zonas superiores donde daban a luz. Los machos por su parte merodeaban por el centro de la caja cerca de la comida.
-![20220524_125359](https://user-images.githubusercontent.com/101754764/171240481-17cdbc80-0b49-4b0d-b1fb-473eb85b7160.jpg)
